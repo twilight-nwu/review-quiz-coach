@@ -46,7 +46,7 @@ review-quiz-coach/
 例如：
 
 ```bash
-git clone https://github.com/twilight-nwu/green-brook.git review-quiz-coach
+git clone https://github.com/twilight-nwu/review-quiz-coach.git review-quiz-coach
 ```
 
 然后把整个 `review-quiz-coach/` 文件夹放进你的 skills / user_skills 目录（豆包桌面端的用户技能目录，或其它支持 `SKILL.md` 的 Agent 客户端）。
